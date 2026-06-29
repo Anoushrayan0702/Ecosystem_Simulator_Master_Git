@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2163c810e5173244b0ff3d6645d2094, type: 3}
+  m_Name: Deer
+  m_EditorClassIdentifier: 
+  speciesID: 1
+  speciesName: Deer
+  prefab: {fileID: 2584096166975922382, guid: 600df22a39b68e649969daf80d5407cd, type: 3}
+  bodyCol: {r: 0.5660378, g: 0.21465634, b: 0, a: 0}
+  sizeMultiplier: 1
+  MaxEnergy: 100
+  MaxHealth: 100
+  baseMetabolism: 0.5
+  MaxAge: 400
+  MaxFood: 50
+  FoodConversionEfficiency: 0.7
+  FeedingRate: 5
+  preferredFoodIDs: ffffffff
+  AttackPower: 0
+  AttackCooldown: 1
+  MaxWaterSatisfaction: 50
+  DrinkingRate: 5
+  WaterUseRate: 0.1
+  AccelerationPower: 2.5
+  LinearDrag: 0.5
+  movementEnergyCost: 0.1
+  TurnPower: 240
+  RotationalDrag: 2
+  preferredTerrain: 0
+  PerceptionRange: 15
+  FeedingRange: 1.5
+  fieldOfView: 270
+  numOfRays: 7
+  matingCooldown: 30
+  matingRange: 2
+  mutationRateNN: 0.75
+  mutationAmountNN: 0.1
+  learnRate: 0.001
+  hiddenLayers: 06000000
+  outputCount: 6

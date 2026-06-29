@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6382684936864193604
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6041590507496703742}
+  - component: {fileID: 7239484843333618011}
+  - component: {fileID: 4869277756311567761}
+  - component: {fileID: 2931458764448772744}
+  - component: {fileID: -953069029650635230}
+  m_Layer: 0
+  m_Name: Wolf
+  m_TagString: Animal
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6041590507496703742
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6382684936864193604}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -9.237774, y: 0.00045980467, z: -9.6297035}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &7239484843333618011
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6382684936864193604}
+  m_Mesh: {fileID: -5495902117074765545, guid: 10054761b2d2b844caf86ceeae05273f, type: 3}
+--- !u!23 &4869277756311567761
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6382684936864193604}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 5c60c3fefd3d39c4fb70d58c66ff80cf, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!136 &2931458764448772744
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6382684936864193604}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_Enabled: 1
+  m_Radius: 1.07
+  m_Height: 1.2
+  m_Direction: 2
+  m_Center: {x: 0.0027536526, y: 0.59954, z: 0.021773398}
+--- !u!114 &-953069029650635230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6382684936864193604}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea2fba68d8758254aaf44007d2bb152b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  isAlive: 1
+  CurrentEnergy: 0
+  MaxEnergy: 0
+  MaxHealth: 0
+  baseMetabolism: 0
+  foodGiven: 0
+  speciesData: {fileID: 0}
+  dna:
+    bodyCol: {r: 0, g: 0, b: 0, a: 0}
+    sizeMultiplier: 0
+    MaxEnergy: 0
+    MaxHealth: 0
+    baseMetabolism: 0
+    MaxAge: 0
+    MaxFood: 0
+    FoodConversionEfficiency: 0
+    FeedingRate: 0
+    AttackPower: 0
+    AttackCooldown: 0
+    MaxWaterSatisfaction: 0
+    DrinkingRate: 0
+    WaterUseRate: 0
+    MovementSpeed: 0
+    movementEnergyCost: 0
+    TurnRate: 0
+    PerceptionRange: 0
+    FeedingRange: 0
+    fieldOfView: 0
+    numOfRays: 0
+    matingCooldown: 0
+    matingRange: 0
+    mutationRateNN: 0
+    mutationAmountNN: 0
+    hiddenLayers: 
+    outputCount: 0
+  meshRenderer: {fileID: 4869277756311567761}
+  ID: 0
+  speciesID: 0
+  inputCount: 0
+  lastMoveSuccess: 0
+  lastChoiceSuccess: 0
+  isTakingDamage: 0

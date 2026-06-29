@@ -1,0 +1,47 @@
+DURING LIFESPAN:
+
+> In each frame, store the current inputs, the movement values, and the discrete output chosen
+
+AT DEATH:
+
+> Declare a 1D array of rewards (G)
+
+> Loop through every frame and calculate the G for each frame
+
+> Declare a 3D array of 'Weight Changes' and a 2D array of 'Bias Changes'
+
+> Loop through each frame:
+
+>> Run the entire neural network for that frame, storing the values of every neuron in a 2D-array.
+
+>> Loop through all layers (except input), starting from the output layer:
+
+>>> If error sums already exists, set 'previous error sums' to be a copy of errorSums.
+
+>>> Create/Reset an array of 'error sums', with length equal to the number of nodes in the layer BEFORE this one.
+
+>>> Loop through all outputs:
+
+>>> Loop through all weights attached to that output, i.e., input_number changes:
+
+>>>>> If it IS the last layer:
+
+>>>>>> If the output was continuous:
+
+>>>>>>> Find ((movement - Output)/(sigma)^2 as error_Out
+
+>>>>>> If the output was discrete:
+
+>>>>>>> Find (target - Output) as error_Out
+
+>>>>>> Add error_Out*WeightsOfThatLayer[input_number, output_number] to errorSums[input_number]
+
+>>>>>> Add learnRate*error_Out*NeuronOutputs[layerBeforeThis,input_number]*G(t) to WeightChanges[layer_number,input_number,output_number]
+
+>>>>> If it IS NOT the last layer:
+
+>>>>>> Find error_Out as previousErrorSums[output_number]*ActivationDerivative(NeuronOutputs[thisLayer,output_number]
+
+>>>>>> Add error_Out*WeightsOfThatLayer[input_number, output_number] to errorSums[input_number]
+
+>>>>>> Add learnRate*error_Out*NeuronOutputs[layerBeforeThis,input_number]*G(t) to WeightChanges[layer_number,input_number,output_number]

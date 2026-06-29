@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: dd7426fce11d513409a97f0dfbd3ab68
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - terrainParent: {instanceID: 0}
+  - landPrefab: {fileID: 4207601746754028802, guid: 461d6a1a8ead6c341aa9aff6a52ebc1c, type: 3}
+  - waterPrefab: {fileID: 2972854745415112691, guid: 668b6035636cc87479598e807c58c831, type: 3}
+  - plantPrefab: {fileID: 5372317456831649152, guid: 9712c44ac54f0c642841ecab3e2ebf89, type: 3}
+  - animalPrefab: {fileID: 2441970672228371068, guid: eeece687fcec86c4184b995ed78aa150, type: 3}
+  - plantsParent: {instanceID: 0}
+  - animalsParent: {instanceID: 0}
+  - statsText: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
